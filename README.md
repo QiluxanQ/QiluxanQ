@@ -1,19 +1,28 @@
-## Hi there 👋
-## 📊 Статистика языков
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=QiluxanQ&layout=compact&theme=dark)
+# 👋 Привет, я Илья!
+
+**Frontend-разработчик** | React • TypeScript • React Native
+
+---
+
+## 🛠 Стек
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react)
+![Zustand](https://img.shields.io/badge/Zustand-000?style=flat)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git)
+
+---
 
 
-<!--
-**QiluxanQ/QiluxanQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📫 Контакты
 
-Here are some ideas to get you started:
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram)](https://t.me/QilasQ)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📊 Статистика
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=QiluxanQ&show_icons=true&theme=default)
